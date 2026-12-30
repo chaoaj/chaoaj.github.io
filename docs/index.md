@@ -24,7 +24,10 @@
 ## Repositories:
 
 ### Games:
-[Pile Up Poker](https://www.the-chaos.com/alvin/pileuppoker/)
+
+[Ascender game](https://chaoaj.github.io/ascender/)
+
+[Blackjack-blitz web](https://chaoaj.github.io/blackjack-blitz/)
 
 [Cal-Puzzle](https://chaoaj.github.io/cal-puzzle/)
 
@@ -32,11 +35,23 @@
 
 [15 puzzle](https://chaoaj.github.io/15puzzle/)
 
+[Flip or Quit game](https://chaoaj.github.io/flip-or-quit/)
+
 [Food Chain Island](https://chaoaj.github.io/food-chain-island/)
+
+[Hunt the Wumpus 3d game](https://chaoaj.github.io/hunt-the-wumpus-2d/3d/)
+
+[Murduko game](https://chaoaj.github.io/murduko)
+
+[Pile Up Poker](https://www.the-chaos.com/alvin/pileuppoker/)
 
 [Qless game](https://chaoaj.github.io/qless-game/)
 
+[Soducku game](https://chaoaj.github.io/soducku)
+
 [Tangram puzzle](https://chaoaj.github.io/tangram-puzzle)
+
+[Worder game](https://chaoaj.github.io/worder)
 
 
 
